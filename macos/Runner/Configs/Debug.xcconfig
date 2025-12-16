@@ -1,0 +1,5 @@
+#include "../../Flutter/Flutter-Debug.xcconfig"
+#include "Warnings.xcconfig"
+
+// Suppress linker warnings about missing Metal toolchain search paths
+OTHER_LDFLAGS = $(inherited) -Xlinker -no_warn_duplicate_libraries
